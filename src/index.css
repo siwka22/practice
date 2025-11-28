@@ -1,0 +1,24 @@
+@import "tailwindcss";
+.foto{
+    background: url(/public/Group\ 20473.svg);
+    background-size: cover;
+    background-position: center;
+}
+.but1{
+    background-color: rgb(16, 170, 85);
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+.but1:hover {
+    opacity: 0.9;
+}
+
+.but{
+    background-color: rgb(16, 170, 85);
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.but{
+    opacity: 0.5;
+}
